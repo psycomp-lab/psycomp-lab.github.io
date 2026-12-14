@@ -11,4 +11,5 @@
   iris: https://research.uniroma1.it/researcher/e718f70a13a4eca71ef44adf1e733140e9e12ac49c2021890fe6a2a5
   scholar: https://scholar.google.com/citations?hl=it&user=QshZWAcAAAAJ
   scopus: https://www.scopus.com/authid/detail.uri?authorId=56736363600
-  # dblp and orcid: not found, add here when available
+  dblp: https://dblp.org/pid/188/0017.html
+  orcid: https://orcid.org/0000-0001-9955-1926
