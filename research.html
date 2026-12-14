@@ -35,6 +35,24 @@ lead: "Our common thread: computer interfaces with bodies and nonverbal abilitie
 <section class="band">
   <div class="in">
     <div class="section-head">
+      <div><p class="kicker">Results</p><h2>Selected results</h2></div>
+      <a class="btn btn-outline" href="{{ "/publications.html" | relative_url }}">All publications</a>
+    </div>
+    <div class="grid">
+      {% for p in site.data.publications %}{% if p.highlight %}
+      <div class="card">
+        <p class="meta">{{ p.year }}</p>
+        <h3 style="font-size:17px">{{ p.title }}</h3>
+        <p>{{ p.venue }}</p>
+      </div>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="in">
+    <div class="section-head">
       <div><p class="kicker">Where we publish</p><h2>Venues</h2></div>
     </div>
     <div class="chips">

@@ -1,4 +1,8 @@
 # Newest first. Fields: year, title, authors, venue, url (optional), doi (optional)
+
+# Work by Andrea Chirico (Department of Psychology), selected from his IRIS Sapienza record
+# (2020 onwards, chosen for relevance to the lab). Author order is not shown on IRIS, so it is not reproduced here.
+# highlight: true  ->  also shown under "Selected results" on the Research page
 - year: 2026
   title: Impact of Multimodal Emotional Input on User Experience in Chatbots
   authors: Li, Fong, Mancini, Niewiadomski
@@ -11,6 +15,7 @@
   title: Designing Interactions for Artificial Commensal Companions
   authors: Fong, Soufargi, Mancini, Niewiadomski
   venue: DIS 2025 Companion
+  highlight: true
 - year: 2025
   title: A Social Robot Companion for Individuals Eating Alone
   authors: Soufargi, Niewiadomski, Fong, Mancini
@@ -19,6 +24,7 @@
   title: "From Polarization to Pro-Sociality: Measuring Beneficence in Controversial Online Conversations"
   authors: M. Cinelli, G. Etta, V. Franzoni, M. Mancini, R. Niewiadomski
   venue: IEEE Access, vol. 12, pp. 153011–153022
+  highlight: true
   url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10602506
   doi: 10.1109/ACCESS.2024.10602506
 - year: 2024
@@ -45,3 +51,40 @@
   venue: Lecture Notes in Computer Science, vol. 13949, pp. 210–223
   url: https://link.springer.com/chapter/10.1007/978-3-031-71704-8_15
   doi: 10.1007/978-3-031-71704-8_15
+- year: 2024
+  title: "Synchronization of a Virtual Reality Scenario to Uterine Contractions for Labor Pain Management: Development Study and Randomized Controlled Trial"
+  authors: Andrea Chirico and co-authors
+  venue: Games for Health Journal
+  highlight: true
+- year: 2024
+  title: "Exploring the Psychological Nexus of Virtual and Augmented Reality on Physical Activity in Older Adults: A Rapid Review"
+  authors: Andrea Chirico and co-authors
+  venue: Behavioral Sciences
+- year: 2024
+  title: Dual Cognitive/Motor Training in Augmented Reality
+  authors: Andrea Chirico and co-authors
+  venue: Proceedings of the 2024 International Conference on Advanced Visual Interfaces (AVI)
+- year: 2024
+  title: Multimodal interactive VR mindfulness experience
+  authors: Andrea Chirico and co-authors
+  venue: Proceedings of the 2024 International Conference on Advanced Visual Interfaces (AVI)
+  highlight: true
+- year: 2024
+  title: Fostering Interactive Mindfulness Experiences in VR
+  authors: Andrea Chirico and co-authors
+  venue: Extended Reality
+- year: 2024
+  title: "Measuring Self-Efficacy for Exercise among Older Adults: Psychometric Properties and Measurement Invariance of a Brief Version of the Self-Efficacy for Exercise (SEE) Scale"
+  authors: Andrea Chirico and co-authors
+  venue: Healthcare
+- year: 2023
+  title: "The role of sense of presence in expressing cognitive abilities in a virtual reality task: an initial validation study"
+  authors: Andrea Chirico and co-authors
+  venue: Scientific Reports
+  highlight: true
+- year: 2022
+  title: Application of Real and Virtual Radial Arm Maze Task in Human
+  authors: Palombi et al.
+  venue: Brain Sciences, vol. 12, no. 4, art. 468
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9027137/
+  highlight: true
