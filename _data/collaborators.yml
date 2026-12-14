@@ -9,13 +9,13 @@
   url: https://www.researchgate.net/profile/Radoslaw-Niewiadomski
   photo: imgs/radoslaw.jpg
   status: current
-- name: Prof Roberto Bresin
-  place: KTH Royal Institute of Technology, Stockholm, Sweden
-  url: https://www.kth.se/profile/roberto/
-  status: past
 - name: Dr Beatrice Biancardi
   place: CESI LINEACT, Paris, France
   url: https://lineact.cesi.fr/en/cv-chercheurs/biancardi-beatrice/
+  status: current
+- name: Prof Roberto Bresin
+  place: KTH Royal Institute of Technology, Stockholm, Sweden
+  url: https://www.kth.se/profile/roberto/
   status: past
 - name: Prof Antonio Giordano
   place: Temple University, Philadelphia, USA
