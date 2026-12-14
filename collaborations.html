@@ -3,17 +3,35 @@ layout: default
 title: Collaborations
 hero: Collaborations
 kicker: Our network
-lead: We collaborate with research groups in Europe and the USA. PhD students and postdocs can build on this network for visiting periods and joint publications.
+lead: We work with research groups in Europe and the USA. PhD students and postdocs can build on this network for visiting periods and joint publications.
 ---
 
 <section class="band">
-  <div class="in grid">
-    {% for c in site.data.collaborators %}
+  <div class="in">
+    <div class="section-head"><div><p class="kicker">Now</p><h2>Current collaborations</h2></div></div>
+    <div class="grid">
+      {% for c in site.data.collaborators %}{% if c.status == "current" %}
     <a class="card" href="{{ c.url }}" style="text-decoration:none;color:inherit">
       {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% endif %}
       <h3>{{ c.name }}</h3>
       <p>{{ c.place }}</p>
     </a>
-    {% endfor %}
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="in">
+    <div class="section-head"><div><p class="kicker">Our network</p><h2>Past collaborations</h2></div></div>
+    <div class="grid">
+      {% for c in site.data.collaborators %}{% if c.status == "past" %}
+    <a class="card" href="{{ c.url }}" style="text-decoration:none;color:inherit">
+      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% endif %}
+      <h3>{{ c.name }}</h3>
+      <p>{{ c.place }}</p>
+    </a>
+      {% endif %}{% endfor %}
+    </div>
   </div>
 </section>
