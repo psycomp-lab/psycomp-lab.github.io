@@ -12,7 +12,7 @@ lead: We work with research groups in Europe and the USA. PhD students and postd
     <div class="grid">
       {% for c in site.data.collaborators %}{% if c.status == "current" %}
     <a class="card" href="{{ c.url }}" style="text-decoration:none;color:inherit">
-      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% endif %}
+      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% else %}{% assign nm = c.name | split: " " %}{% if nm.first == "ACME" %}{% else %}<span class="avatar" aria-hidden="true" style="width:72px;height:72px;font-size:26px">{{ nm[1] | slice: 0 }}{{ nm.last | slice: 0 }}</span>{% endif %}{% endif %}
       <h3>{{ c.name }}</h3>
       <p>{{ c.place }}</p>
     </a>
@@ -27,7 +27,7 @@ lead: We work with research groups in Europe and the USA. PhD students and postd
     <div class="grid">
       {% for c in site.data.collaborators %}{% if c.status == "past" %}
     <a class="card" href="{{ c.url }}" style="text-decoration:none;color:inherit">
-      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% endif %}
+      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% else %}{% assign nm = c.name | split: " " %}{% if nm.first == "ACME" %}{% else %}<span class="avatar" aria-hidden="true" style="width:72px;height:72px;font-size:26px">{{ nm[1] | slice: 0 }}{{ nm.last | slice: 0 }}</span>{% endif %}{% endif %}
       <h3>{{ c.name }}</h3>
       <p>{{ c.place }}</p>
     </a>
