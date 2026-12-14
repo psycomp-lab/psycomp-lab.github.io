@@ -25,8 +25,11 @@ lead: A selection of recent papers by lab members from Computer Science and Psyc
       {% for a in site.data.authors %}
       <p style="margin:{% unless forloop.first %}18px{% else %}0{% endunless %} 0 10px"><b>{{ a.name }}</b>{% if a.note %}<br><span style="color:var(--soft);font-size:14px">{{ a.note }}</span>{% endif %}</p>
       <div class="btns" style="margin-top:0">
-        <a class="btn btn-outline" href="{{ a.iris }}">IRIS Sapienza</a>
-        <a class="btn btn-outline" href="{{ a.scholar }}">Google Scholar</a>
+        {% if a.iris %}<a class="btn btn-outline" href="{{ a.iris }}">IRIS Sapienza</a>{% endif %}
+        {% if a.scholar %}<a class="btn btn-outline" href="{{ a.scholar }}">Google Scholar</a>{% endif %}
+        {% if a.scopus %}<a class="btn btn-outline" href="{{ a.scopus }}">Scopus</a>{% endif %}
+        {% if a.dblp %}<a class="btn btn-outline" href="{{ a.dblp }}">dblp</a>{% endif %}
+        {% if a.orcid %}<a class="btn btn-outline" href="{{ a.orcid }}">ORCID</a>{% endif %}
       </div>
       {% endfor %}
     </aside>
