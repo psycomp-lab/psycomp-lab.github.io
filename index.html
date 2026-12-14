@@ -1,0 +1,112 @@
+---
+layout: default
+title: Home
+---
+
+<section class="hero band">
+  <div class="in">
+    <div class="txt">
+      <p class="kicker">Computer Science × Psychology · Sapienza University of Rome</p>
+      <h1>Machines that understand <em>bodies, emotions and people</em></h1>
+      <p class="lead">PsyComp Lab builds intelligent systems that interact with humans in a natural and intuitive way: embodied agents and social robots, immersive virtual and augmented reality, and models of emotion and behaviour grounded in psychology.</p>
+      <div class="btns">
+        <a class="btn btn-light" href="{{ "/join.html" | relative_url }}">PhD and postdoc opportunities</a>
+        <a class="btn btn-ghost" href="{{ "/research.html" | relative_url }}">Explore our research</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 560 420" role="img" aria-label="Two overlapping circles, computer science and psychology, crossed by flowing lines of movement">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b43d50"/><stop offset="1" stop-color="#5e1824"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9cd86"/><stop offset="1" stop-color="#c9a24c"/></linearGradient>
+      </defs>
+      <circle cx="230" cy="250" r="160" fill="url(#g1)"/>
+      <circle cx="360" cy="230" r="150" fill="#f3b7c1" opacity=".22"/>
+      <circle cx="430" cy="110" r="58" fill="url(#g2)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M10 330 C120 200 220 360 320 230 S500 140 555 220" stroke="#fff" stroke-width="3" opacity=".9"/>
+        <path d="M10 355 C120 225 220 385 320 255 S500 165 555 245" stroke="#fff" stroke-width="2" opacity=".55"/>
+        <path d="M10 380 C120 250 220 410 320 280 S500 190 555 270" stroke="#fff" stroke-width="1.5" opacity=".3"/>
+        <path d="M70 130 C150 70 240 160 310 100" stroke="#e9cd86" stroke-width="3" stroke-dasharray="2 10"/>
+      </g>
+      <g fill="#fff"><circle cx="320" cy="230" r="7"/><circle cx="120" cy="262" r="4" opacity=".7"/><circle cx="505" cy="170" r="4" opacity=".7"/></g>
+      <text x="150" y="190" fill="#fff" opacity=".9" font-family="Inter Tight, sans-serif" font-weight="700" font-size="22">CS</text>
+      <text x="400" y="300" fill="#fff" opacity=".9" font-family="Inter Tight, sans-serif" font-weight="700" font-size="30">Ψ</text>
+    </svg>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in split">
+    <div>
+      <p class="kicker">About the lab</p>
+      <h2>Where Computer Science and Psychology converge</h2>
+      <p>The lab stems from a collaborative initiative between the <a href="https://www.di.uniroma1.it/en">Department of Computer Science</a> and the <a href="https://web.uniroma1.it/dip38/home">Department of Psychology</a> at Sapienza University of Rome.</p>
+      <p>We develop intelligent systems designed to interact with humans in a natural and intuitive manner. By integrating methodological and theoretical advances from both disciplines, we design and test innovative solutions that improve Human–Computer Interaction across domains, from health and wellbeing to education, games and everyday social life.</p>
+      <p>Our main research areas include Artificial Intelligence, embodied agents, Virtual and Augmented Reality, Psychometrics and Data Analysis.</p>
+    </div>
+    <div class="card">
+      <h3>What we work on</h3>
+      <div class="chips">
+        <span class="chip">Embodied agents</span><span class="chip">Social robots</span><span class="chip">Computational commensality</span><span class="chip">Affective computing</span><span class="chip">Multimodal interaction</span><span class="chip">Expressive movement</span><span class="chip">Virtual reality</span><span class="chip">Augmented reality</span><span class="chip">Human-like game AI</span><span class="chip">Psychometrics</span><span class="chip">Wellbeing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint tight">
+  <div class="in facts">
+    <div><b>2</b><span>departments in one lab: Computer Science and Psychology</span></div>
+    <div><b>20+</b><span>years of research on expressive embodied agents</span></div>
+    <div><b>10</b><span>EU-funded projects in the PI's track record, incl. DANCE, WhoLoDancE and ILHAIRE</span></div>
+    <div><b>6</b><span>collaborating groups in Europe and the USA, past and present</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <div class="section-head">
+      <div><p class="kicker">Research</p><h2>Our research themes</h2></div>
+      <a class="btn btn-outline" href="{{ "/research.html" | relative_url }}">All research</a>
+    </div>
+    {% include themes.html %}
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="in">
+    <div class="section-head">
+      <div><p class="kicker">Projects</p><h2>Ongoing projects</h2></div>
+      <a class="btn btn-outline" href="{{ "/projects.html" | relative_url }}">All projects</a>
+    </div>
+    <div class="grid">
+      <a class="card" href="{{ "/projects.html#cocoa" | relative_url }}" style="text-decoration:none;color:inherit">
+        <p class="meta">Social robots · AI</p>
+        <h3>COCOA</h3>
+        <p>Computational models of commensality: artificial companions that share a meal with people.</p>
+      </a>
+      <a class="card" href="{{ "/projects.html#mindfulness" | relative_url }}" style="text-decoration:none;color:inherit">
+        <p class="meta">Virtual reality · Health</p>
+        <h3>Mindfulness in VR</h3>
+        <p>Interactive mindfulness scenarios in virtual reality for patients undergoing chemotherapy.</p>
+      </a>
+      <a class="card" href="{{ "/projects.html#resilience" | relative_url }}" style="text-decoration:none;color:inherit">
+        <p class="meta">Psychology · Virtual environments</p>
+        <h3>Risk and resilience in youth</h3>
+        <p>A multi-method study of disadvantaged young people in ecological and virtual environments.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <div class="cta">
+      <div>
+        <p class="kicker" style="color:#e9cd86">Join us</p>
+        <h2>Looking for a PhD or a postdoc?</h2>
+        <p>New PhD and postdoc positions are coming soon. If you want to build machines that interact with people on an emotional and social level, get in touch now: we are happy to talk about ideas and upcoming calls.</p>
+      </div>
+      <div class="btns"><a class="btn btn-light" href="{{ "/join.html" | relative_url }}">Why join PsyComp Lab</a></div>
+    </div>
+  </div>
+</section>

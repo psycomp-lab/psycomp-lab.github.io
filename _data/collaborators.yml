@@ -1,0 +1,35 @@
+# status: current or past. Current collaborations are shown first on the Collaborations page.
+- name: Prof Giovanna Varni
+  place: Department of Information Engineering and Computer Science, University of Trento, Italy
+  url: https://iris.unitn.it/cris/rp/rp46103
+  photo: imgs/giovanna.png
+  status: current
+- name: Prof Radoslaw Niewiadomski
+  place: Department of Computer Science, University of Genoa, Italy
+  url: https://www.researchgate.net/profile/Radoslaw-Niewiadomski
+  photo: imgs/radoslaw.jpg
+  status: current
+- name: Prof Beatrice Biancardi
+  place: CESI LINEACT, Paris, France
+  url: https://lineact.cesi.fr/en/cv-chercheurs/biancardi-beatrice/
+  status: current
+- name: Prof Danilo Avola
+  place: Department of Computer Science, Sapienza University of Rome, Italy
+  url: https://research.uniroma1.it/researcher/e46974dc481037d0583a126f393319b8ed49a28a60be4e8194b1679d
+  status: current
+- name: Prometheus Laboratory
+  place: Computer vision, machine learning, XR and multimodal interaction · Department of Computer Science, Sapienza University of Rome, Italy
+  url: https://prometheus.di.uniroma1.it/
+  status: current
+- name: Prof Roberto Bresin
+  place: KTH Royal Institute of Technology, Stockholm, Sweden
+  url: https://www.kth.se/profile/roberto/
+  status: past
+- name: Prof Antonio Giordano
+  place: Temple University, Philadelphia, USA
+  url: https://cst.temple.edu/about/faculty-staff/antonio-giordano
+  status: past
+- name: ACME Lab · Dr Annalisa Setti and Dr Jason Chan
+  place: University College Cork, Ireland
+  url: https://www.acmelab.science
+  status: past

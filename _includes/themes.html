@@ -1,0 +1,10 @@
+<div class="grid">
+  {% for t in site.data.themes %}
+  <div class="card">
+    <span class="icon">{% include icon.html name=t.icon %}</span>
+    <h3>{{ t.title }}</h3>
+    <p>{{ t.text }}</p>
+    {% if include.full %}<p style="margin-top:12px;font-size:14px"><b style="color:var(--ink)">Examples:</b> {{ t.examples }}</p>{% endif %}
+  </div>
+  {% endfor %}
+</div>

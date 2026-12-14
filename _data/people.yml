@@ -1,0 +1,41 @@
+# Lab members. Add a person by copying one entry.
+# photo: path under /imgs (leave empty to show initials)
+# role: shown under the name
+- group: Department of Computer Science
+  members:
+    - name: Maurizio Mancini
+      title: Prof
+      role: Associate Professor · Coordinator, PhD Programme in Computer Science
+      photo: imgs/maurizio-mancini.jpg
+      url: https://research.uniroma1.it/researcher/602fc59d475eb3424350ecb321baa87767d50003ddf1043a40f1fd90
+      interests: Embodied agents, social robots, multimodal and affective interaction, extended reality
+    - name: Selim Soufargi
+      title: Dr
+      role: Researcher
+      photo: imgs/selim.jpg
+      url: https://cocoa-research.github.io/people.html#Selim
+      interests: Social robots and artificial commensal companions
+    - name: Yifei Li
+      role: PhD Student
+      photo:
+      url:
+      interests: Multimodal emotional interaction with conversational agents
+- group: Department of Psychology
+  members:
+    - name: Andrea Chirico
+      title: Prof
+      role: Associate Professor
+      photo: imgs/andrea.jpeg
+      url: https://research.uniroma1.it/researcher/e718f70a13a4eca71ef44adf1e733140e9e12ac49c2021890fe6a2a5
+      interests: Virtual and augmented reality for physical activity, mindfulness and health; motivation and wellbeing
+    - name: Fabio Alivernini
+      title: Prof
+      role: Professor
+      photo: imgs/fabio.jpg
+      url: https://research.uniroma1.it/en/researcher/838953f048bfa2bfd6018add9fc26a0266584001a85649b02c3d3091?page=1
+    - name: Tommaso Palombi
+      title: Dr
+      role: Researcher
+      photo: imgs/tommaso.jpg
+      url: https://corsidilaurea.uniroma1.it/en/users/tommasopalombiuniroma1it
+      interests: Immersive virtual environments and physical activity

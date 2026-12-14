@@ -1,0 +1,72 @@
+---
+layout: default
+title: Join us
+hero: Join us
+kicker: PhD students and postdocs
+lead: Help us build machines that understand bodies, emotions and people. We are looking for curious researchers from computer science, psychology and related fields.
+---
+
+<section class="band">
+  <div class="in">
+    {% if site.data.positions.size > 0 %}
+    <div class="section-head"><div><p class="kicker">Now open</p><h2>Open positions</h2></div></div>
+    <div class="grid">
+      {% for p in site.data.positions %}
+      <div class="card">
+        <p class="meta">{{ p.type }}{% if p.project %} · {{ p.project }}{% endif %}</p>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.topic }}</p>
+        {% if p.deadline %}<p><b style="color:var(--ink)">Deadline:</b> {{ p.deadline | date: "%-d %B %Y" }}</p>{% endif %}
+        {% if p.url %}<a class="more" href="{{ p.url }}">Read the call</a>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="notice">
+      <h3>New PhD and postdoc positions are coming soon</h3>
+      <p>There are no open calls at this moment. If you are interested, write to us now: we are happy to discuss research ideas early, and we will let you know when the next calls open.</p>
+      <p><a class="btn" href="mailto:m.mancini@di.uniroma1.it?subject=%5BPsyComp%20Lab%5D%20PhD%2Fpostdoc%20interest">Express your interest</a></p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="in">
+    <div class="section-head"><div><p class="kicker">Why PsyComp Lab</p><h2>Six reasons to do your research with us</h2></div></div>
+    <div class="grid">
+      <div class="card"><h3>Truly interdisciplinary</h3><p>Computer science and psychology in one lab. You will learn to build systems and to evaluate them with people, on research that also touches music, dance and food studies.</p></div>
+      <div class="card"><h3>Distinctive, publishable topics</h3><p>Embodied agents, social robots for commensality, extended reality and human-like game AI, published at venues such as IEEE Transactions on Affective Computing, ICMI, IVA, ACII and CHI PLAY.</p></div>
+      <div class="card"><h3>Funded projects to join</h3><p>Work on active projects such as COCOA on artificial commensal companions, building on the experience of a decade of EU-funded research.</p></div>
+      <div class="card"><h3>Careful supervision</h3><p>Maurizio Mancini has co-supervised five PhD students at Sapienza, University College Cork and the University of Genoa, plus many Master's theses.</p></div>
+      <div class="card"><h3>An inside view of the PhD programme</h3><p>Maurizio Mancini coordinates the PhD Programme in Computer Science at Sapienza, so he can explain admissions, funding and timelines clearly.</p></div>
+      <div class="card"><h3>An international network</h3><p>Visiting periods and joint papers with partners such as Sorbonne University (ISIR), Télécom Paris, KTH, UCL, TU Delft, University of Genoa, University of Trento and University College Cork.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in split">
+    <div>
+      <p class="kicker">Topics</p>
+      <h2>What you could work on</h2>
+      <ul class="ticks">
+        <li><b>Embodied agents and social robots</b>Artificial companions that perceive and express nonverbal behaviour, for example while sharing a meal.</li>
+        <li><b>Extended reality for wellbeing</b>Virtual and augmented reality for mindfulness, physical activity and cognitive training.</li>
+        <li><b>Multimodal and affective computing</b>Recognising and generating emotion from movement, voice and sound.</li>
+        <li><b>Human-like game AI</b>Reinforcement learning agents that adapt to players and behave believably.</li>
+      </ul>
+      <p style="margin-top:18px;color:var(--soft)">Have your own idea that fits our themes? We would love to hear it.</p>
+    </div>
+    <div>
+      <p class="kicker">How to apply</p>
+      <h2>Next steps</h2>
+      <ol class="steps">
+        <li><b>Write to us.</b> Send an email to <a href="mailto:m.mancini@di.uniroma1.it">m.mancini@di.uniroma1.it</a> with your CV and a few lines on the topic you would like to work on.</li>
+        <li><b>Talk with us.</b> We will get back to you to discuss your background, interests and possible projects.</li>
+        <li><b>Apply to the call.</b> PhD positions are awarded through the annual call of the Sapienza PhD Programme in Computer Science; postdoc positions (assegni di ricerca) through dedicated calls. We will point you to the right one.</li>
+      </ol>
+      <p style="margin-top:22px;color:var(--soft)">Sapienza students looking for a Bachelor's or Master's thesis are also welcome: just write to us.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,37 @@
+---
+layout: default
+title: Publications
+hero: Publications
+kicker: Selected recent work
+lead: A selection of recent papers by lab members from Computer Science and Psychology. Full, always up-to-date lists are on the profiles below.
+---
+
+<section class="band">
+  <div class="in split">
+    <div>
+      {% assign last = 0 %}
+      {% for p in site.data.publications %}
+        {% if p.year != last %}<p class="year">{{ p.year }}</p>{% assign last = p.year %}{% endif %}
+        <div class="pub">
+          <div class="t">{% if p.url %}<a href="{{ p.url }}" style="color:inherit">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+          <div class="a">{{ p.authors }}</div>
+          <div class="v">{{ p.venue }}</div>
+          {% if p.doi %}<div class="links"><a href="https://doi.org/{{ p.doi }}">DOI</a>{% if p.url %}<a href="{{ p.url }}">Paper</a>{% endif %}</div>{% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    <aside class="card" style="position:sticky;top:96px">
+      <h3>Full publication lists</h3>
+      {% for a in site.data.authors %}
+      <p style="margin:{% unless forloop.first %}18px{% else %}0{% endunless %} 0 10px"><b>{{ a.name }}</b>{% if a.note %}<br><span style="color:var(--soft);font-size:14px">{{ a.note }}</span>{% endif %}</p>
+      <div class="btns" style="margin-top:0">
+        {% if a.iris %}<a class="btn btn-outline" href="{{ a.iris }}">IRIS Sapienza</a>{% endif %}
+        {% if a.scholar %}<a class="btn btn-outline" href="{{ a.scholar }}">Google Scholar</a>{% endif %}
+        {% if a.scopus %}<a class="btn btn-outline" href="{{ a.scopus }}">Scopus</a>{% endif %}
+        {% if a.dblp %}<a class="btn btn-outline" href="{{ a.dblp }}">dblp</a>{% endif %}
+        {% if a.orcid %}<a class="btn btn-outline" href="{{ a.orcid }}">ORCID</a>{% endif %}
+      </div>
+      {% endfor %}
+    </aside>
+  </div>
+</section>

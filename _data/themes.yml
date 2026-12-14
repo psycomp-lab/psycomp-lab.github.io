@@ -1,0 +1,20 @@
+- title: Embodied agents and social robots
+  icon: agent
+  text: Virtual humans and social robots with expressive gestures and nonverbal behaviour. Our current focus is artificial commensal companions, agents that share a meal with people.
+  examples: Computational commensality, expressive gesture, nonverbal behaviour, transactive memory in teams
+- title: Extended reality for wellbeing
+  icon: vr
+  text: Immersive virtual and augmented reality to support mindfulness, physical activity, cognitive and motor training, and to study perception and behaviour in controlled yet realistic settings.
+  examples: VR mindfulness, AR motivation for physical activity, gamified cognitive tasks
+- title: Affective and multimodal computing
+  icon: wave
+  text: Systems that recognise and express emotion and social signals through body movement, voice and sound, from full-body movement qualities and laughter to nonverbal leadership and emotional chatbots.
+  examples: Movement analysis, sonification, laughter, emotional conversational agents
+- title: Psychology, psychometrics and data analysis
+  icon: chart
+  text: Rigorous measurement and modelling of motivation, wellbeing and social behaviour, linking psychological theory to the design and evaluation of interactive technology.
+  examples: Self-Determination Theory, longitudinal and multilevel designs, online pro-social behaviour
+- title: Human-like game AI
+  icon: game
+  text: Reinforcement learning agents for video games that adapt their difficulty to the player and play in a believable, human-like way.
+  examples: Dynamic difficulty adjustment, human-likeness of AI players
