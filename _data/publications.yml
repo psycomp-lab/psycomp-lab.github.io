@@ -1,0 +1,47 @@
+# Newest first. Fields: year, title, authors, venue, url (optional), doi (optional)
+- year: 2026
+  title: Impact of Multimodal Emotional Input on User Experience in Chatbots
+  authors: Li, Fong, Mancini, Niewiadomski
+  venue: CHIRA 2025, Communications in Computer and Information Science
+- year: 2026
+  title: Individual Differences in Social and Emotional Responses to Robotic Dining Companions
+  authors: Fong, Soufargi, Li, Mancini, Niewiadomski
+  venue: ICSR+AI 2025, Lecture Notes in Computer Science
+- year: 2025
+  title: Designing Interactions for Artificial Commensal Companions
+  authors: Fong, Soufargi, Mancini, Niewiadomski
+  venue: DIS 2025 Companion
+- year: 2025
+  title: A Social Robot Companion for Individuals Eating Alone
+  authors: Soufargi, Niewiadomski, Fong, Mancini
+  venue: IUI 2025 Companion
+- year: 2024
+  title: "From Polarization to Pro-Sociality: Measuring Beneficence in Controversial Online Conversations"
+  authors: M. Cinelli, G. Etta, V. Franzoni, M. Mancini, R. Niewiadomski
+  venue: IEEE Access, vol. 12, pp. 153011–153022
+  url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10602506
+  doi: 10.1109/ACCESS.2024.10602506
+- year: 2024
+  title: Enhancing Physical Activity through Motivational Stimuli in Augmented Reality
+  authors: B. Cazzolli, T. Palombi, M. Mancini, F. Alivernini, F. Lucidi, A. Chirico
+  venue: Proceedings of the 2024 International Conference on Advanced Visual Interfaces (AVI), pp. 1–2
+  url: https://dl.acm.org/doi/abs/10.1145/3656650.3656745
+  doi: 10.1145/3656650.3656745
+- year: 2024
+  title: The Impact of Immersive Virtual Environments on Cognitive and Emotional Responses to Physical Activity
+  authors: T. Palombi, B. Cazzolli, M. Mancini, F. Alivernini, F. Lucidi, A. Chirico
+  venue: Proceedings of the 2024 International Conference on Advanced Visual Interfaces (AVI), pp. 1–3
+  url: https://dl.acm.org/doi/abs/10.1145/3656650.3656744
+  doi: 10.1145/3656650.3656744
+- year: 2024
+  title: Exploring Virtual Reality as a Tool for Enhancing Emotional Engagement in Physical Training
+  authors: M. Mancini, T. Palombi, B. Cazzolli, F. Alivernini, F. Lucidi, A. Chirico
+  venue: Proceedings of the 2024 International Conference on Advanced Visual Interfaces (AVI), pp. 1–4
+  url: https://dl.acm.org/doi/abs/10.1145/3656650.3656753
+  doi: 10.1145/3656650.3656753
+- year: 2024
+  title: The Role of Virtual Environments in Promoting Physical and Mental Well-being
+  authors: M. Mancini, A. Chirico, F. Lucidi, F. Alivernini, B. Cazzolli
+  venue: Lecture Notes in Computer Science, vol. 13949, pp. 210–223
+  url: https://link.springer.com/chapter/10.1007/978-3-031-71704-8_15
+  doi: 10.1007/978-3-031-71704-8_15

@@ -1,0 +1,20 @@
+- name: Prof Roberto Bresin
+  place: KTH Royal Institute of Technology, Stockholm, Sweden
+  url: https://www.kth.se/profile/roberto/
+- name: Dr Beatrice Biancardi
+  place: CESI LINEACT, Paris, France
+  url: https://lineact.cesi.fr/en/cv-chercheurs/biancardi-beatrice/
+- name: Prof Antonio Giordano
+  place: Temple University, Philadelphia, USA
+  url: https://cst.temple.edu/about/faculty-staff/antonio-giordano
+- name: ACME Lab · Dr Annalisa Setti and Dr Jason Chan
+  place: University College Cork, Ireland
+  url: https://www.acmelab.science
+- name: Prof Giovanna Varni
+  place: Department of Computer Science, University of Trento, Italy
+  url: https://www.scopus.com/authid/detail.uri?authorId=24765745800
+  photo: imgs/giovanna.png
+- name: Dr Radoslaw Niewiadomski
+  place: Department of Computer Science, University of Genoa, Italy
+  url: https://www.researchgate.net/profile/Radoslaw-Niewiadomski
+  photo: imgs/radoslaw.jpg

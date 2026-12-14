@@ -2,70 +2,68 @@
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
 {% seo %}
+    <link rel="icon" href="{{ "/imgs/psycomp-mark.png" | relative_url }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    <!--[if lt IE 9]>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-    <![endif]-->
   </head>
   <body>
-    <div class="wrapper">
-      <header>
-        {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" alt="Logo" />
-        {% endif %}
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-        
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="in bar">
+        <a class="brand" href="{{ "/" | relative_url }}">
+          <span class="mark"><img src="{{ "/imgs/psycomp-mark.png" | relative_url }}" alt=""></span>
+          <span><b>{{ site.title }}</b><small>Sapienza University of Rome</small></span>
+        </a>
+        <input type="checkbox" id="menu" class="menu-toggle" aria-label="Open menu">
+        <label for="menu" class="menu-btn" aria-hidden="true"><span></span></label>
+        <nav class="nav" aria-label="Main">
+          {% for item in site.data.nav %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% endfor %}
+          <a class="nav-cta" href="{{ "/join.html" | relative_url }}"{% if page.url == "/join.html" %} aria-current="page"{% endif %}>Join us</a>
+        </nav>
+      </div>
+    </header>
 
-
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
-
-        {% if site.show_downloads %}
-        <ul class="downloads">
-          <li><a href="{{ site.github.zip_url }}">Download <strong>ZIP File</strong></a></li>
-          <li><a href="{{ site.github.tar_url }}">Download <strong>TAR Ball</strong></a></li>
-          <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
-        </ul>
-        {% endif %}
-        
-         <ul class="downloads">
-          <li><a href="{{ "/" | absolute_url }}">Home</a></li>
-          <li><a href="{{ "/" | absolute_url }}projects.html">Projects</a></li>
-          <li><a href="{{ "/" | absolute_url }}collaborations.html">Collaborations</a></li>
-        </ul>
-        
-        <ul class="downloads">
-          <!--li><a href="{{ "/" | absolute_url }}partners.html">Partners</a></li-->
-          <li><a href="{{ "/" | absolute_url }}people.html">People</a></li>
-          <li><a href="{{ "/" | absolute_url }}publications.html">Publications</a></li>
-          <li><a href="{{ "/" | absolute_url }}contacts.html">Contacts</a></li>
-        </ul>
-        
-    
-
-      </header>
-      <section>
-
+    <main id="main">
+      {% if page.hero %}
+      <div class="page-head band">
+        <div class="in">
+          {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
+          <h1>{{ page.hero }}</h1>
+          {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+        </div>
+      </div>
+      {% endif %}
       {{ content }}
+    </main>
 
-      </section>
-      <footer>
-      &#169; 2025 - PsyComp Lab
-      </footer>
-    </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
-    {% if site.google_analytics %}
-    <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-      ga('create', '{{ site.google_analytics }}', 'auto');
-      ga('send', 'pageview');
-    </script>
-    {% endif %}
+    <footer class="site-footer band">
+      <div class="in foot">
+        <div>
+          <p class="foot-title">{{ site.title }}</p>
+          <p>A joint initiative of the <a href="https://www.di.uniroma1.it/en">Department of Computer Science</a> and the <a href="https://web.uniroma1.it/dip38/home">Department of Psychology</a>, Sapienza University of Rome.</p>
+        </div>
+        <div>
+          <p class="foot-title">Explore</p>
+          <p>
+            {% for item in site.data.nav %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a><br>{% endfor %}
+          </p>
+        </div>
+        <div>
+          <p class="foot-title">Prospective PhD students and postdocs</p>
+          <p>We are always happy to hear from curious researchers.</p>
+          <a class="btn btn-light" href="{{ "/join.html" | relative_url }}">Join us</a>
+        </div>
+      </div>
+      <div class="in foot-bottom">
+        <img src="{{ "/imgs/sapienza-logo.png" | relative_url }}" alt="Sapienza University of Rome" class="sapienza">
+        <span>&#169; {{ site.time | date: "%Y" }} {{ site.title }}</span>
+      </div>
+    </footer>
   </body>
 </html>

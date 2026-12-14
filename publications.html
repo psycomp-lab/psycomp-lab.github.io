@@ -1,0 +1,33 @@
+---
+layout: default
+title: Publications
+hero: Publications
+kicker: Selected recent work
+lead: A selection of recent papers by lab members. Full, always up-to-date lists are on the profiles below.
+---
+
+<section class="band">
+  <div class="in split">
+    <div>
+      {% assign last = 0 %}
+      {% for p in site.data.publications %}
+        {% if p.year != last %}<p class="year">{{ p.year }}</p>{% assign last = p.year %}{% endif %}
+        <div class="pub">
+          <div class="t">{% if p.url %}<a href="{{ p.url }}" style="color:inherit">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+          <div class="a">{{ p.authors }}</div>
+          <div class="v">{{ p.venue }}</div>
+          {% if p.doi %}<div class="links"><a href="https://doi.org/{{ p.doi }}">DOI</a>{% if p.url %}<a href="{{ p.url }}">Paper</a>{% endif %}</div>{% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    <aside class="card" style="position:sticky;top:96px">
+      <h3>Full publication lists</h3>
+      <p style="margin-bottom:14px">Maurizio Mancini, 130+ publications since 2002:</p>
+      <div class="btns" style="margin-top:0">
+        <a class="btn" href="https://scholar.google.com/citations?user=RJLyh1wAAAAJ">Google Scholar</a>
+        <a class="btn btn-outline" href="https://dblp.org/pid/77/5808.html">dblp</a>
+        <a class="btn btn-outline" href="https://orcid.org/0000-0002-9933-8583">ORCID</a>
+      </div>
+    </aside>
+  </div>
+</section>

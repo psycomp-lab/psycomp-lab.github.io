@@ -1,0 +1,19 @@
+---
+layout: default
+title: Collaborations
+hero: Collaborations
+kicker: Our network
+lead: We collaborate with research groups in Europe and the USA. PhD students and postdocs can build on this network for visiting periods and joint publications.
+---
+
+<section class="band">
+  <div class="in grid">
+    {% for c in site.data.collaborators %}
+    <a class="card" href="{{ c.url }}" style="text-decoration:none;color:inherit">
+      {% if c.photo %}<img class="avatar" src="{{ c.photo | prepend: '/' | relative_url }}" alt="" loading="lazy" style="width:72px;height:72px">{% endif %}
+      <h3>{{ c.name }}</h3>
+      <p>{{ c.place }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>

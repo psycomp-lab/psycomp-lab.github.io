@@ -1,5 +1,9 @@
 theme: jekyll-theme-minimal
 title: 'PsyComp Lab'
-description: '<p style="text-align:left">@ Computer Science Department & Psychology Department, Sapienza University of Rome</p>'
-logo: /imgs/logo.png
+tagline: 'Where computer science and psychology meet'
+description: 'PsyComp Lab, Department of Computer Science and Department of Psychology, Sapienza University of Rome. Embodied agents, social robots, extended reality and affective computing for natural human-machine interaction.'
+lang: en
+logo: /imgs/psycomp-logo.png
 show_downloads: false
+exclude:
+  - README.md

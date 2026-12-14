@@ -1,0 +1,37 @@
+---
+layout: default
+title: People
+hero: People
+kicker: Our team
+lead: Computer scientists and psychologists working together at Sapienza University of Rome.
+---
+
+<section class="band">
+  <div class="in">
+    {% for g in site.data.people %}
+    <h2 class="group-title">{{ g.group }}</h2>
+    <div class="people">
+      {% for p in g.members %}
+      <div class="card person">
+        {% if p.photo %}<img class="avatar" src="{{ p.photo | prepend: '/' | relative_url }}" alt="Portrait of {{ p.name }}" loading="lazy">{% else %}{% assign parts = p.name | split: " " %}<span class="avatar" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}
+        <h3>{% if p.url %}<a href="{{ p.url }}">{% endif %}{% if p.title %}{{ p.title }} {% endif %}{{ p.name }}{% if p.url %}</a>{% endif %}</h3>
+        <p class="role">{{ p.role }}</p>
+        {% if p.interests %}<p>{{ p.interests }}</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="in">
+    <div class="cta">
+      <div>
+        <h2>Your photo could be here</h2>
+        <p>We are growing. New PhD and postdoc positions are coming soon.</p>
+      </div>
+      <div class="btns"><a class="btn btn-light" href="{{ "/join.html" | relative_url }}">Join us</a></div>
+    </div>
+  </div>
+</section>
